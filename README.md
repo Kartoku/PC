@@ -46,6 +46,12 @@ Nach 30 Tagen brauchst du einen Code. Codes gibt es nur persönlich, von der Per
 
 Gibt es eine neue Version, lädt das Programm sie im Hintergrund und fragt dich, ob es neu starten soll. Deine Karten bleiben dabei erhalten.
 
+## In Arbeit
+
+- **Kurzer Rundgang** beim ersten Start, der die wichtigsten Dinge zeigt
+- **Hilfe zum Nachschlagen**, zum Beispiel was „Bitte prüfen“ bedeutet oder wie der Abgleich mit dem Handy geht
+- **„Das ist neu“** nach jedem Update
+
 ## Datenschutz
 
 Deine Karten und Fotos bleiben auf deinem Computer. Es gibt kein Konto und keine Werbung. Fotos werden direkt auf deinem Computer erkannt und nicht verschickt. Gleichst du mit deinem Handy ab, gehen die Karten nur durch dein eigenes WLAN.
