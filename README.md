@@ -21,7 +21,7 @@
 <tr>
 <td width="33%" valign="top"><img src="bilder/sets-symbol.svg" width="44" alt=""><br><b>Sets</b><br>Nachschlagen, welche Karten es gibt, welche du hast und welche dir fehlen.</td>
 <td width="33%" valign="top"><img src="bilder/markt-symbol.svg" width="44" alt=""><br><b>Markt</b><br>Sehen, welche Karten gerade steigen oder fallen, und Karten auf die Merkliste setzen.</td>
-<td width="33%" valign="top"><img src="bilder/stapel-symbol.svg" width="44" alt=""><br><b>Mit dem Handy abgleichen</b><br>Mit dem Handy scannen, am PC ansehen. Einmal verbinden, danach im selben WLAN von selbst.</td>
+<td width="33%" valign="top"><img src="bilder/stapel-symbol.svg" width="44" alt=""><br><b>Mit dem Handy abgleichen</b><br>Mit dem Handy scannen und am PC live mitsehen. Einmal verbinden, danach im selben WLAN von selbst.</td>
 </tr>
 </table>
 
@@ -50,7 +50,6 @@ Gibt es eine neue Version, lädt das Programm sie im Hintergrund und fragt dich,
 
 - **Kurzer Rundgang** beim ersten Start, der die wichtigsten Dinge zeigt
 - **Hilfe zum Nachschlagen**, zum Beispiel was „Bitte prüfen“ bedeutet oder wie der Abgleich mit dem Handy geht
-- **Neue Handy-Seite am PC**: live mitsehen, was du scannst
 - **„Das ist neu“** nach jedem Update
 
 ## Datenschutz
