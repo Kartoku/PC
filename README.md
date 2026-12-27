@@ -50,6 +50,7 @@ Gibt es eine neue Version, lädt das Programm sie im Hintergrund und fragt dich,
 
 - **Kurzer Rundgang** beim ersten Start, der die wichtigsten Dinge zeigt
 - **Hilfe zum Nachschlagen**, zum Beispiel was „Bitte prüfen“ bedeutet oder wie der Abgleich mit dem Handy geht
+- **Neue Handy-Seite am PC**: live mitsehen, was du scannst
 - **„Das ist neu“** nach jedem Update
 
 ## Datenschutz
